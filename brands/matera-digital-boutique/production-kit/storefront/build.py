@@ -16,5 +16,9 @@ for name, xs in presets.items():
   out.save(p/f'mdb-{name}-{label}-{wh[0]}.webp', 'WEBP', quality=85, method=6)
   if label=='share':out.save(p/f'mdb-{name}-share-{wh[0]}.jpg',quality=92,progressive=True,optimize=True)
 for name in presets:
- im=Image.open(s/f'{name}.png' if (s/f'{name}.png').exists() else s/f'{name}.webp').convert('RGB')
+ png=s/f'{name}.png'
+ # Keep a WebP fallback unchanged when it is the only source master.
+ if not png.exists():
+  continue
+ im=Image.open(png).convert('RGB')
  im.save(s/f'{name}.webp','WEBP',quality=93,method=6)
