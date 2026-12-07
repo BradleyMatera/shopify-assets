@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" role="img" aria-labelledby="title description">
+<title id="title">Measure your mouse space before choosing a desk mat</title><desc id="description">A top-down desk diagram with width and depth arrows, plus a reminder to leave room for clips, cables and a keyboard.</desc>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b6baa9" stroke-opacity=".27"/></pattern><marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#945238"/></marker></defs>
+<rect width="1000" height="1500" fill="#f8f2e7"/>
+<path d="M64 72h72m28 0H936" stroke="#8f9b84" stroke-width="2"/>
+<circle cx="76" cy="119" r="12" fill="#965339"/><text x="103" y="130" font-family="DejaVu Sans,sans-serif" font-weight="bold" font-size="27" letter-spacing="3" fill="#264135">DESK FIELD NOTES / 01</text>
+<text x="65" y="278" font-family="DejaVu Serif,serif" font-weight="bold" font-size="100" fill="#20352c">Measure</text>
+<text x="65" y="388" font-family="DejaVu Serif,serif" font-weight="bold" font-size="94" fill="#20352c">the desk first.</text>
+<text x="68" y="461" font-family="DejaVu Sans,sans-serif" font-size="34" fill="#3a4e3d">The mat has to fit your setup, not just the desk.</text>
+<rect x="65" y="530" width="870" height="574" rx="31" fill="#eae8d8"/>
+<rect x="65" y="530" width="870" height="574" rx="31" fill="url(#grid)"/>
+<rect x="158" y="644" width="628" height="316" rx="23" fill="#b9c5ab" stroke="#4b634e" stroke-width="4" stroke-dasharray="10 9"/>
+<rect x="209" y="729" width="287" height="112" rx="14" fill="#284537"/>
+<g stroke="#e2e9d5" stroke-width="8" stroke-linecap="round" stroke-dasharray="10 14"><path d="M229 753h249m-249 29h249m-249 29h65m110 0h74"/></g><path d="M310 811h82" stroke="#e2e9d5" stroke-width="8" stroke-linecap="round"/>
+<rect x="578" y="715" width="87" height="143" rx="44" fill="#f6f1e3" stroke="#284537" stroke-width="5"/><path d="M578 767h87m-43-52v51" stroke="#284537" stroke-width="4"/>
+<path d="M623 711v-32q0-31 29-35h69q28 0 28-30v-30" fill="none" stroke="#284537" stroke-width="4" stroke-linecap="round"/>
+<rect x="722" y="559" width="54" height="29" rx="6" fill="#284537"/><text x="616" y="596" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#284537">CABLE CLIP</text>
+<path d="M173 1003h598m60-344v286" stroke="#945238" stroke-width="4" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="471" y="1051" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="27" font-weight="bold" fill="#794632">USABLE WIDTH</text>
+<text x="870" y="802" transform="rotate(90 870 802)" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="25" font-weight="bold" fill="#794632">USABLE DEPTH</text>
+<path d="M65 1160h870" stroke="#a5a991" stroke-width="2"/>
+<text x="65" y="1230" font-family="DejaVu Sans,sans-serif" font-size="34" fill="#20352c">Leave room for the keyboard and cable clips.</text>
+<text x="65" y="1285" font-family="DejaVu Sans,sans-serif" font-size="34" fill="#20352c">Then compare cloth and glass in the guide.</text>
+<rect x="0" y="1372" width="1000" height="128" fill="#20352c"/>
+<text x="66" y="1451" font-family="DejaVu Sans,sans-serif" font-size="31" font-weight="bold" letter-spacing="3" fill="#f8f2e7">MATERA DIGITAL BOUTIQUE</text>
+</svg>
