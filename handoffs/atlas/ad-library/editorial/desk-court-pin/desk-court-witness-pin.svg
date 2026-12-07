@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500">
+<title>Desk Court: the cable takes the stand</title>
+<desc>Dark green poster with typography in warm cream, an illustrated gold charging cable behind a witness stand, and a red exhibit stamp.</desc>
+<defs>
+ <linearGradient id="forest" x2="1" y2="1"><stop stop-color="#203c30"/><stop offset="1" stop-color="#0a1916"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#ffe0a0"/><stop offset="1" stop-color="#ac7941"/></linearGradient>
+ <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#b7c7a5" stroke-width="1" opacity=".13"/></pattern>
+</defs>
+<rect width="1000" height="1500" fill="url(#forest)"/>
+<rect x="38" y="38" width="924" height="1424" rx="12" fill="none" stroke="#9d8963" stroke-width="2"/>
+<text x="78" y="116" font-family="DejaVu Sans" font-size="24" letter-spacing="5" fill="#dfbc7d">MATERA DIGITAL BOUTIQUE</text>
+<text x="922" y="116" text-anchor="end" font-family="DejaVu Sans Mono" font-size="20" fill="#aebaab">CASE 02</text>
+<path d="M78 155H922" stroke="#9d8963" stroke-width="2"/>
+<text x="76" y="284" font-family="DejaVu Serif" font-weight="bold" font-size="119" fill="#fbefd6">DESK</text>
+<text x="76" y="422" font-family="DejaVu Serif" font-weight="bold" font-size="119" fill="#fbefd6">COURT</text>
+<rect x="78" y="491" width="844" height="616" rx="22" fill="#172822" stroke="#9d8963" stroke-width="2"/>
+<rect x="79" y="492" width="842" height="612" rx="22" fill="url(#grid)"/>
+<circle cx="502" cy="778" r="215" fill="#294136"/>
+<circle cx="502" cy="778" r="197" fill="none" stroke="#9d8963" stroke-width="1" stroke-dasharray="5 13"/>
+<path d="M405 1001C283 961 274 863 372 841C455 822 493 896 562 870C636 843 611 779 526 783C429 787 402 718 439 676C471 640 510 663 518 711" fill="none" stroke="#151b17" stroke-width="37" stroke-linecap="round"/>
+<path d="M405 1001C283 961 274 863 372 841C455 822 493 896 562 870C636 843 611 779 526 783C429 787 402 718 439 676C471 640 510 663 518 711" fill="none" stroke="url(#gold)" stroke-width="21" stroke-linecap="round"/>
+<path d="M476 700L548 689L539 650Q536 634 526 630L486 636Q470 641 471 657Z" fill="url(#gold)" stroke="#241b13" stroke-width="5"/>
+<path d="M484 632L475 595M522 627L514 590" stroke="#f7db9f" stroke-width="12" stroke-linecap="round"/>
+<path d="M312 1008H688L651 1066H349Z" fill="#614226" stroke="#dfbc7d" stroke-width="3"/>
+<path d="M364 1028H636" stroke="#dfbc7d" stroke-width="2"/>
+<g transform="translate(733 743) rotate(9)"><rect x="-94" y="-24" width="188" height="48" rx="3" fill="#472821" stroke="#e5927e" stroke-width="2"/><text text-anchor="middle" y="7" font-family="DejaVu Sans Mono" font-size="22" font-weight="bold" letter-spacing="2" fill="#f3ab94">EXHIBIT A</text></g>
+<text x="79" y="1217" font-family="DejaVu Serif" font-size="45" font-weight="bold" fill="#fbefd6">The cable takes the stand.</text>
+<path d="M78 1264H922" stroke="#9d8963" stroke-width="2"/>
+<text x="79" y="1337" font-family="DejaVu Sans" font-size="25" letter-spacing="2" fill="#dfbc7d">WATCH THE COMEDY SHORT</text>
+<path d="M865 1329h48m-15-15 15 15-15 15" fill="none" stroke="#dfbc7d" stroke-width="4"/>
+<text x="79" y="1399" font-family="DejaVu Sans" font-size="18" letter-spacing="2" fill="#aebaab">FICTIONAL COMEDY / NO PRODUCT CLAIMS</text>
+</svg>
