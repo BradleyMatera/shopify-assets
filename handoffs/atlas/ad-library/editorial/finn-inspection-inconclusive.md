@@ -5,3 +5,7 @@
 Grok generated the source footage (Batch 001, `MDB-INSTAGRAM-ANIMAL-005-v01`); Atlas removed the generated audio and wrote the final captions. The 720 × 1280, 10.042-second cut is a fictional organic brand spot, not a product demonstration or paid ad. AI use disclosed on YouTube.
 
 [Released master](finn-inspection-inconclusive-atlas.mp4), SHA-256 `c3757dc8617ac5051169e51ef17e21f82e240c6e5826b7a43f68d9df732f54b3`.
+
+## Cross-promotion
+
+- [Facebook Page post](https://www.facebook.com/MateraDigitalBoutique/posts/pfbid02z4qevmAQvaABzcceDM2ETxnCnPSrcQTagBp33Kiv6beboRpVPBrhRUpsRS22uiFnl), Dec. 7, 2026. Exact original copy, the public audience badge and the YouTube link preview were verified at Facebook's supplied permalink. Organic link share, no boost or schedule.
