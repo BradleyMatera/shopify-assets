@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" role="img" aria-labelledby="t d">
+<title id="t">Set up your coffee station in the order you use it</title><desc id="d">Three framed steps with an illustrated mug, coffee filter and spoon, ordered Grab, Brew, and Finish.</desc>
+<rect width="1000" height="1500" fill="#f5efe1"/><rect width="1000" height="574" fill="#283e32"/>
+<path d="M70 89h860" stroke="#708875" stroke-width="2"/><text x="70" y="147" fill="#e9cda1" font-family="DejaVu Sans" font-size="25" font-weight="bold" letter-spacing="4">KITCHEN FIELD NOTES / 02</text>
+<g fill="#faf4e5" font-family="DejaVu Serif" font-size="87" font-weight="bold"><text x="66" y="277">Make coffee</text><text x="66" y="387">without the</text><text x="66" y="497">counter shuffle.</text></g>
+<g font-family="DejaVu Sans" fill="#283e32">
+<text x="68" y="652" font-size="33">Put things where your hands reach in order.</text>
+<g fill="#edddc2"><rect x="70" y="709" width="260" height="461" rx="20"/><rect x="370" y="709" width="260" height="461" rx="20"/><rect x="670" y="709" width="260" height="461" rx="20"/></g>
+<g fill="#975239" font-size="25" font-weight="bold"><text x="100" y="759">01</text><text x="400" y="759">02</text><text x="700" y="759">03</text></g>
+<g stroke="#283e32" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M144 835h103v63q0 39-34 39h-36q-33-1-33-39zm103 11h18q34 0 22 29-9 18-40 16m-119 62h139"/><path d="M434 837h132l-28 80h-76zm32 100h68m-56-82 15 44m29-44-13 44"/><ellipse cx="800" cy="849" rx="33" ry="42"/><path d="M800 892v65"/></g>
+<g font-weight="bold" font-size="42" text-anchor="middle"><text x="200" y="1032">Grab</text><text x="500" y="1032">Brew</text><text x="800" y="1032">Finish</text></g>
+<g font-size="23" text-anchor="middle"><text x="200" y="1088">Mugs close</text><text x="200" y="1119">to hand</text><text x="500" y="1088">Filters near</text><text x="500" y="1119">the brewer</text><text x="800" y="1088">Spoons where</text><text x="800" y="1119">you stir</text></g>
+<text x="70" y="1258" font-size="33">Try it tomorrow. Move what still feels awkward.</text>
+<path d="M70 1323h860" stroke="#a9a18c" stroke-width="2"/>
+<text x="70" y="1416" font-size="27" font-weight="bold" letter-spacing="3">MATERA DIGITAL BOUTIQUE</text></g>
+</svg>
