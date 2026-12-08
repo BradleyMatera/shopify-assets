@@ -1,0 +1,38 @@
+handle,title,admin_products_count_incl_drafts,publication_count,has_image,description_html_chars
+frontpage,Home page,1,7,yes,117
+home-kitchen,Home & Kitchen,270,7,yes,193
+fashion-accessories,Fashion & Accessories,242,7,yes,51
+bags-travel,Bags & Travel,29,7,yes,67
+beauty-self-care,Beauty & Self-Care,101,7,yes,60
+pets,Pets,3,7,yes,56
+tech-desk,Tech & Desk,223,7,yes,1235
+outdoors-fitness,Outdoors & Fitness,67,7,yes,64
+kids-hobbies,Kids & Hobbies,25,7,yes,55
+digital-downloads,Digital Downloads,1,7,no,56
+under-25,Under $25,301,7,yes,163
+new-arrivals,New Arrivals,895,7,yes,155
+keyboards-keycaps,Keyboards & Keycaps,67,7,yes,145
+computers-monitors,Computers & Monitors,26,7,yes,308
+mice-desk-accessories,Mice & Desk Accessories,34,7,yes,87
+audio,Headphones & Audio,38,7,yes,126
+gaming-consoles-accessories,Consoles & Controllers,14,7,yes,134
+auto-tools,Auto & Tools,15,7,yes,234
+pc-parts-networking,PC Parts & Networking,19,7,yes,157
+fashion-wing,Fashion Wing,264,1,yes,91
+beauty-counter,Beauty Counter,97,1,yes,43
+electronics-store,Electronics Store,199,1,yes,78
+game-room-toy-shop,Game Room & Toy Shop,32,1,yes,64
+home-store,Home Store,243,1,yes,72
+sports-outdoors,Sports & Outdoors,50,1,yes,44
+gift-shop,Gift Shop,4,1,yes,51
+pets-baby,Pets & Baby,9,1,yes,63
+womens-fashion,Women's Fashion,27,1,yes,74
+mens-fashion,Men's Fashion,11,1,yes,77
+clothing,Clothing,106,1,yes,69
+activewear,Activewear,41,1,yes,94
+hats-caps,Hats & Caps,38,1,yes,49
+socks,Socks,43,1,yes,53
+sunglasses-eyewear,Sunglasses & Eyewear,6,1,yes,49
+bedding-decor-bath,"Bedding, Decor & Bath",110,1,yes,84
+kitchen-dining,Kitchen & Dining,95,1,yes,73
+housewares-storage,Housewares & Storage,38,1,yes,65

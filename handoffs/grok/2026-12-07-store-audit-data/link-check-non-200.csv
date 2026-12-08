@@ -1,0 +1,7 @@
+url,status,redirect_target
+https://materadigitalboutique.myshopify.com/customer_authentication/redirect?locale=en&region_country=US,302,(redirect to customer account login; expected)
+https://www.facebook.com/profile.php?id=61596262976256,302,https://www.facebook.com/MateraDigitalBoutique/
+https://www.shopify.com/legal/privacy/app-users,301,https://www.shopify.com/legal/privacy/consumers
+https://youtube.com/shorts/-uMQIvH9YGs,301,https://www.youtube.com/shorts/-uMQIvH9YGs
+https://youtube.com/shorts/A3CURwPUU60,301,https://www.youtube.com/shorts/A3CURwPUU60
+https://youtube.com/shorts/G1UVzVODO28?feature=share,301,https://www.youtube.com/shorts/G1UVzVODO28?feature=share
