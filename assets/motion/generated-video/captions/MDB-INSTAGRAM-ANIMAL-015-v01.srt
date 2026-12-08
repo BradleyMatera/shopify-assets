@@ -1,0 +1,21 @@
+1
+00:00:00,000 --> 00:00:02,500
+Someone is stealing shoes.
+
+2
+00:00:02,500 --> 00:00:05,000
+Suspect identified.
+
+3
+00:00:05,000 --> 00:00:08,000
+Suspect has no comment.
+
+4
+00:00:08,000 --> 00:00:11,500
+Correction:
+suspect was organizing.
+
+5
+00:00:11,500 --> 00:00:14,000
+Every pair accounted for.
+
