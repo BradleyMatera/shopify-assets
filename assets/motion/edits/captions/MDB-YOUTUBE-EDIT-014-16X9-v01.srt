@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:02,500
+Desk Court is in session.
+
+2
+00:00:02,500 --> 00:00:05,000
+The jury is freezing.
+
+3
+00:00:05,000 --> 00:00:09,000
+The witness is... warm.
+
+4
+00:00:09,000 --> 00:00:12,000
+Court is adjourned. Indefinitely.
+

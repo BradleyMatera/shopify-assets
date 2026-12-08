@@ -1,0 +1,18 @@
+1
+00:00:00,000 --> 00:00:03,500
+Mailroom, 9:00 a.m.
+Everything is squared.
+
+2
+00:00:03,500 --> 00:00:06,500
+The fan clocks in.
+
+3
+00:00:06,500 --> 00:00:09,000
+Management is processing.
+
+4
+00:00:09,000 --> 00:00:14,000
+New filing system:
+one leg.
+
