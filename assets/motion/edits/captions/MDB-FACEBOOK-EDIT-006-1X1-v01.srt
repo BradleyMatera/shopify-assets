@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,000
+Margo is reviewing
+the luggage lineup.
+
+2
+00:00:03,000 --> 00:00:06,500
+She has notes.
+
+3
+00:00:06,500 --> 00:00:10,042
+Verdict: she is
+riding it.
+

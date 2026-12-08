@@ -1,0 +1,28 @@
+1
+00:00:01,600 --> 00:00:05,000
+The cable has been
+called to testify.
+
+2
+00:00:05,000 --> 00:00:09,000
+"I decline to
+remain connected."
+
+3
+00:00:09,000 --> 00:00:13,400
+The witness
+unplugs itself.
+
+4
+00:00:15,000 --> 00:00:17,500
+The jury is freezing.
+
+5
+00:00:17,500 --> 00:00:22,000
+The witness is... warm.
+
+6
+00:00:22,000 --> 00:00:27,000
+Court is adjourned.
+Indefinitely.
+

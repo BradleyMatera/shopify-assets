@@ -1,0 +1,26 @@
+1
+00:00:01,600 --> 00:00:05,500
+Finn has a lead.
+
+2
+00:00:05,500 --> 00:00:11,500
+Following the clues...
+
+3
+00:00:13,000 --> 00:00:16,000
+Case 212: one sock.
+No partner.
+
+4
+00:00:16,000 --> 00:00:19,000
+Finn has the scent.
+
+5
+00:00:19,000 --> 00:00:22,000
+Under the cushion...
+
+6
+00:00:22,000 --> 00:00:25,000
+Pair reunited.
+Case closed.
+
