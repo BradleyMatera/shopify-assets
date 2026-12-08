@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:03,000
+DESK COURT is now in session.
+
+2
+00:00:03,000 --> 00:00:07,000
+The cable is asked to testify...
+
+3
+00:00:07,000 --> 00:00:10,000
+...and unplugs itself from the testimony.
+
+4
+00:00:10,000 --> 00:00:12,000
+The court has no further questions.
+

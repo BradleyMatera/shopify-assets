@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:03,000
+After hours.
+
+2
+00:00:03,000 --> 00:00:09,000
+Every find gets its own spotlight.
+
+3
+00:00:09,000 --> 00:00:12,000
+A world of finds. One destination.
+

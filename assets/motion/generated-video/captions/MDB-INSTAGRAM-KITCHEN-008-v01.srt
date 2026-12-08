@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:03,000
+The drawer will not close.
+
+2
+00:00:03,000 --> 00:00:06,000
+Investigation: a spatula standing guard.
+
+3
+00:00:06,000 --> 00:00:09,000
+Lay it flat. Slide it shut.
+
+4
+00:00:09,000 --> 00:00:12,000
+Silence. Victory.
+
