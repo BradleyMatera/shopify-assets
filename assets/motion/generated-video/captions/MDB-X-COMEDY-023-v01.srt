@@ -1,0 +1,14 @@
+1
+00:00:00,000 --> 00:00:03,000
+The race of the century.
+
+2
+00:00:03,000 --> 00:00:06,500
+One competitor
+has wandered off.
+
+3
+00:00:06,500 --> 00:00:10,000
+Slow and steady
+keeps the lane.
+
