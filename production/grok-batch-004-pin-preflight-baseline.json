@@ -1,0 +1,185 @@
+{
+ "tool": "handoffs/atlas/qa/visual-preflight/compare-pin-image.py (copied unchanged from origin/main ea5518d)",
+ "run": "2026-12-07, box, offline",
+ "note": "Pre-publication baseline only. This is NOT a served-image check and does not approve or count any release.",
+ "self_test_vs_736px_reencode": [
+  {
+   "asset_id": "MDB-PINTEREST-KITCHEN-016-v01",
+   "exit": 0,
+   "result": "compare_visually_before_approval",
+   "flags": [],
+   "expected_size": [
+    1000,
+    1500
+   ],
+   "served_size": [
+    736,
+    1104
+   ],
+   "normalized_rms": 0.0031,
+   "worst_tile_rms": 0.005
+  },
+  {
+   "asset_id": "MDB-PINTEREST-KITCHEN-017-v01",
+   "exit": 0,
+   "result": "compare_visually_before_approval",
+   "flags": [],
+   "expected_size": [
+    1000,
+    1500
+   ],
+   "served_size": [
+    736,
+    1104
+   ],
+   "normalized_rms": 0.0039,
+   "worst_tile_rms": 0.006
+  },
+  {
+   "asset_id": "MDB-PINTEREST-HOME-018-v01",
+   "exit": 0,
+   "result": "compare_visually_before_approval",
+   "flags": [],
+   "expected_size": [
+    1000,
+    1500
+   ],
+   "served_size": [
+    736,
+    1104
+   ],
+   "normalized_rms": 0.0037,
+   "worst_tile_rms": 0.006
+  },
+  {
+   "asset_id": "MDB-PINTEREST-KITCHEN-019-v01",
+   "exit": 0,
+   "result": "compare_visually_before_approval",
+   "flags": [],
+   "expected_size": [
+    1000,
+    1500
+   ],
+   "served_size": [
+    736,
+    1104
+   ],
+   "normalized_rms": 0.0031,
+   "worst_tile_rms": 0.0046
+  },
+  {
+   "asset_id": "MDB-PINTEREST-GARDEN-020-v01",
+   "exit": 0,
+   "result": "compare_visually_before_approval",
+   "flags": [],
+   "expected_size": [
+    1000,
+    1500
+   ],
+   "served_size": [
+    736,
+    1104
+   ],
+   "normalized_rms": 0.0035,
+   "worst_tile_rms": 0.0051
+  },
+  {
+   "asset_id": "MDB-PINTEREST-TRAVEL-021-v01",
+   "exit": 0,
+   "result": "compare_visually_before_approval",
+   "flags": [],
+   "expected_size": [
+    1000,
+    1500
+   ],
+   "served_size": [
+    736,
+    1104
+   ],
+   "normalized_rms": 0.0029,
+   "worst_tile_rms": 0.0043
+  },
+  {
+   "asset_id": "MDB-PINTEREST-BATH-022-v01",
+   "exit": 0,
+   "result": "compare_visually_before_approval",
+   "flags": [],
+   "expected_size": [
+    1000,
+    1500
+   ],
+   "served_size": [
+    736,
+    1104
+   ],
+   "normalized_rms": 0.0033,
+   "worst_tile_rms": 0.0051
+  },
+  {
+   "asset_id": "MDB-PINTEREST-BEAUTY-023-v01",
+   "exit": 0,
+   "result": "compare_visually_before_approval",
+   "flags": [],
+   "expected_size": [
+    1000,
+    1500
+   ],
+   "served_size": [
+    736,
+    1104
+   ],
+   "normalized_rms": 0.0034,
+   "worst_tile_rms": 0.006
+  },
+  {
+   "asset_id": "MDB-PINTEREST-HOME-024-v01",
+   "exit": 0,
+   "result": "compare_visually_before_approval",
+   "flags": [],
+   "expected_size": [
+    1000,
+    1500
+   ],
+   "served_size": [
+    736,
+    1104
+   ],
+   "normalized_rms": 0.004,
+   "worst_tile_rms": 0.006
+  },
+  {
+   "asset_id": "MDB-PINTEREST-DESK-025-v01",
+   "exit": 0,
+   "result": "compare_visually_before_approval",
+   "flags": [],
+   "expected_size": [
+    1000,
+    1500
+   ],
+   "served_size": [
+    736,
+    1104
+   ],
+   "normalized_rms": 0.0034,
+   "worst_tile_rms": 0.0046
+  },
+  {
+   "asset_id": "MDB-PINTEREST-HOME-026-v01",
+   "exit": 0,
+   "result": "compare_visually_before_approval",
+   "flags": [],
+   "expected_size": [
+    1000,
+    1500
+   ],
+   "served_size": [
+    736,
+    1104
+   ],
+   "normalized_rms": 0.0031,
+   "worst_tile_rms": 0.0046
+  }
+ ],
+ "cross_pin_pairs_tested": 110,
+ "cross_pin_pairs_not_flagged": []
+}
