@@ -1,0 +1,9 @@
+1
+00:00:00,000 --> 00:00:01,900
+Margo spots the window display.
+
+2
+00:00:01,900 --> 00:00:03,500
+Margo is just looking.
+Officially.
+

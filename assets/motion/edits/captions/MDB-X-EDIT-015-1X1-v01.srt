@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:02,500
+Someone is stealing shoes.
+
+2
+00:00:05,000 --> 00:00:08,000
+Suspect has no comment.
+
+3
+00:00:08,000 --> 00:00:14,000
+Correction: suspect was organizing.
+
