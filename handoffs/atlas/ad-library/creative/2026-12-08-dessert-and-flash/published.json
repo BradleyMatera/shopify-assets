@@ -1,0 +1,25 @@
+{
+  "dateCT": "2026-12-08",
+  "paidSpendUsd": 0,
+  "placements": [
+    {
+      "platform": "X",
+      "format": "organic link post",
+      "publicUrl": "https://x.com/materadigital/status/2130493804822024207",
+      "destination": "https://materadigitalboutique.myshopify.com/products/black-lightning-reflective?variant=68068189667556&utm_source=x&utm_medium=organic_social&utm_campaign=flash_test&utm_content=black_lightning",
+      "verified": "Native permalink and t.co resolution HTTP 200 at exact variant. Uses native link preview, not uploaded merchandise photo."
+    },
+    {
+      "platform": "Facebook",
+      "format": "organic public link post",
+      "publicUrl": "https://www.facebook.com/permalink.php?story_fbid=122117928405542099&id=61596262976256",
+      "destination": "https://materadigitalboutique.myshopify.com/products/cake-stand-small?variant=68068200448228&utm_source=facebook&utm_medium=organic_social&utm_campaign=dessert_promotion&utm_content=natural_10in",
+      "verified": "Public Page permalink, exact variant on clickable caption link, native Page's standard link preview; no uploaded merchandise photo."
+    }
+  ],
+  "additionalArtwork": {
+    "file": "dessert-pin.png",
+    "sha256": "907f49b7ed8dd80f151859ea36706fc774f05ea5baff0de1ea4097ff245a7e0a",
+    "origin": "Original vector-style artwork, no supplier image used. Not yet published on Pinterest in this receipt."
+  }
+}
