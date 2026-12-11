@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+ <defs>
+  <pattern id="paper" width="23" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="5" r="1" fill="#b67b59" opacity=".16"/><circle cx="16" cy="13" r=".6" fill="#b67b59" opacity=".24"/></pattern>
+  <linearGradient id="steel" x2="1" y2=".8"><stop stop-color="#eef6e9"/><stop offset="1" stop-color="#6faba3"/></linearGradient>
+  <pattern id="wood" width="160" height="37" patternUnits="userSpaceOnUse"><path d="M-8 28Q43 8 83 19T169 10M0 34Q74 26 166 31M36 2q33 7 91 1" fill="none" stroke="#8d503d" opacity=".45" stroke-width="1.7"/></pattern>
+ </defs>
+ <rect width="1200" height="675" fill="#fae7c0"/><rect width="1200" height="675" fill="url(#paper)"/>
+ <path d="M46 53h1108M46 623h1108" stroke="#462a34" stroke-width="4"/>
+ <g fill="#462a34" font-family="DejaVu Sans">
+  <text x="57" y="96" font-size="24" letter-spacing="4" font-weight="bold">KITCHEN DRAWER COURT</text>
+  <text x="57" y="196" font-size="64" font-family="DejaVu Serif" font-weight="bold">The drawer</text>
+  <text x="57" y="278" font-size="64" font-family="DejaVu Serif" font-weight="bold">opened two</text>
+  <text x="57" y="360" font-size="64" font-family="DejaVu Serif" font-weight="bold">inches.</text>
+  <text x="62" y="451" font-size="31" font-weight="bold" fill="#9b3b43">The ladle took that personally.</text>
+ </g>
+ <g transform="translate(584 119)" stroke="#462a34" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <ellipse cx="300" cy="441" rx="260" ry="28" fill="#d4a67e" stroke="none"/>
+  <path d="M72 87 164 20 521 21 558 66 558 391 478 457 72 446Z" fill="#b96c4e"/>
+  <path d="M470 110 558 66 558 391 478 457Z" fill="#9b533f"/>
+  <path d="M72 87 471 111 557 65 519 22 165 21Z" fill="#dd9f6a"/>
+  <path d="M72 88 471 111 557 65 519 22 165 21Z" fill="url(#wood)" stroke="none"/>
+  <path d="M74 319 478 331 478 454 74 446Z" fill="#ce8e61"/>
+  <path d="M91 343 458 351 458 432 91 425Z" fill="#c57d52" stroke-width="3"/>
+  <path d="M91 343 458 351 458 432 91 425Z" fill="url(#wood)" stroke="none"/>
+  <path d="M222 377q39 14 94 1l1 13q-46 15-94 0z" fill="#37283a" stroke-width="3"/>
+  <path d="M94 126 449 146 454 315 95 300Z" fill="#51333b"/>
+  <path d="M94 237 454 250 501 299 138 279Z" fill="#93654f"/>
+  <g stroke-width="4">
+   <path d="M159 261q49-10 156 12l14-17-38-14-131 9z" fill="#cc9b78"/>
+   <path d="M365 254l56-28 24 8-26 19-56 9z" fill="#c1cab0"/>
+   <path d="M179 233q-17-51 10-76l9 3q-15 27-8 68" fill="#918969"/>
+  </g>
+  <path d="M307 277 Q326 240 302 188 L251 82 Q245 70 235 74 Q226 77 233 94 L285 197 Q300 228 288 273Z" fill="url(#steel)"/>
+  <path d="M252 90q-7-15-13-10q-6 5 3 18" fill="none" stroke="#fffdf0" stroke-width="3"/>
+  <path d="M253 248 Q292 220 343 236 Q374 246 367 274 Q360 308 315 316 Q269 318 247 292 Q234 274 253 248Z" fill="url(#steel)"/>
+  <path d="M258 250q28-17 60-15q28 0 42 13" fill="none" stroke="#fdf5e5" stroke-width="4"/>
+  <path d="M273 270l18-6M330 258l17 6M289 286q14 16 34-2" fill="none" stroke="#462a34" stroke-width="4"/>
+  <circle cx="285" cy="274" r="3.5" fill="#462a34" stroke="none"/><circle cx="339" cy="270" r="3.5" fill="#462a34" stroke="none"/>
+  <path d="M60 217 21 252 62 274 501 296 472 332 61 314 30 282" fill="#dd9e6b"/>
+  <path d="M50 273q105 14 216 13m95 10 107 5" fill="none" stroke="#8d503d" stroke-width="2"/>
+  <path d="M236 50l-17-22m47 15 7-28M299 62l24-13" fill="none" stroke="#9b3b43" stroke-width="5"/>
+  <path d="M338 140l12-8 9 12 12-8 10 14" fill="none" stroke="#fce1a6" stroke-width="3"/>
+ </g>
+ <text x="61" y="598" fill="#462a34" font-family="DejaVu Sans" font-size="20" font-weight="bold" letter-spacing="2">EXHIBIT A: THE TALL LADLE</text>
+</svg>
