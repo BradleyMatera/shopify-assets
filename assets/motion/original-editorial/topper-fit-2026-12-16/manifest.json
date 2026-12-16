@@ -1,0 +1,17 @@
+{
+  "id": "ATLAS-FIT-NOTE-TOPPER-01",
+  "campaign": "Boutique Fit Notes",
+  "title": "The Topper Counts, Too",
+  "format": "Original 2D editorial animation",
+  "width": 720,
+  "height": 1280,
+  "duration_seconds": 7.5,
+  "decoded_frames": 180,
+  "audio": "none",
+  "product_offer": false,
+  "origin": "Atlas original illustration and animation; no supplier images or external references.",
+  "media_sha256": "78f63740e4056eeda62ce32052c5e31dd0ff8ff222334296c1ca29912bd78759",
+  "media_file": "topper-fit-note.mp4",
+  "editable_source": "animate.py",
+  "archive_status": "Public source archive only; not a verified social publication."
+}
